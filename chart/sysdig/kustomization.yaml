@@ -1,0 +1,7 @@
+resources:
+- all.yaml
+patches:
+- path: ./patches/1778406351_remediate_SecurityContext_runAsUser_for_workload_unguard-microblog-service.yaml
+  target:
+    kind: Deployment
+    namespace: unguard
